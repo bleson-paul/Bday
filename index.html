@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belated Happy Birthday Didduuuuuu 💖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@600&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Caveat:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<canvas id="fx"></canvas>
+<div class="grain"></div><div class="vignette"></div>
+<div class="bar top"></div><div class="bar bottom"></div>
+<audio id="song" loop preload="auto"></audio>
+
+<section id="intro" class="screen">
+  <p class="eyebrow">a little story for someone special</p>
+  <div class="envelope" id="envelope"><div class="flap"></div><div class="seal">💌</div></div>
+  <p class="hint">tap the envelope, Didduuuuu 🥺</p>
+</section>
+
+<main id="site" class="hidden">
+  <button id="musicBtn" title="Play / Pause">♪</button>
+
+  <header class="hero">
+    <p class="eyebrow fade d1">23 · December</p>
+    <h1 class="script fade d2">Belated Happy Birthday</h1>
+    <h1 class="big-name fade d3">Didduuuuuu</h1>
+    <p class="typed" id="typed"></p>
+    <p class="scroll fade d5">scroll slowly ↓</p>
+  </header>
+
+  <section class="sec">
+    <h2 class="title">Our Polaroids</h2>
+    <p class="sub">little pieces of time I never want to lose</p>
+    <div class="gallery">
+      <figure class="polaroid p1 reveal"><div class="ph"><img data-name="photo1.jpg.jpeg" alt=""></div><figcaption>Add caption 1</figcaption></figure>
+      <figure class="polaroid p2 reveal"><div class="ph"><img data-name="photo2.jpg.jpeg" alt=""></div><figcaption>Add caption 2</figcaption></figure>
+      <figure class="polaroid p3 reveal"><div class="ph"><img data-name="photo3.jpg.jpeg" alt=""></div><figcaption>Add caption 3</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="title">Clingy Q&amp;A</h2>
+    <p class="sub">tap a question, Didduuu 🥹</p>
+    <div class="qa" id="qa"></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="title">Letters for you</h2>
+    <p class="sub">open them one by one, slowly</p>
+    <div class="letters" id="letters"></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="title">One last thing...</h2>
+    <p class="sub">are you still mad at me? 😤</p>
+    <div class="btns">
+      <button id="yes" class="btn">No, I forgive you 🥰</button>
+      <button id="no" class="btn alt">Yes, still mad 😡</button>
+    </div>
+    <p id="final" class="final"></p>
+  </section>
+
+  <footer>made with all my love, by your forever clingy one 💖</footer>
+</main>
+
+<div id="modal" class="modal hidden"><div class="paper"><button id="close">✕</button><h3 id="mTitle"></h3><p id="mBody"></p></div></div>
+<script src="script.js"></script>
+</body>
+</html>
